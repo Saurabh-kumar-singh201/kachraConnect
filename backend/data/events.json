@@ -1,0 +1,20 @@
+[
+  {
+    "id": "event-1",
+    "name": "Yamuna Cleanup Drive",
+    "location": "Kalindi Kunj",
+    "date": "12 Apr 2026"
+  },
+  {
+    "id": "event-2",
+    "name": "Composting Workshop",
+    "location": "Greater Noida West",
+    "date": "18 Apr 2026"
+  },
+  {
+    "id": "event-3",
+    "name": "Earth Day Segregation Session",
+    "location": "Noida Sector 18",
+    "date": "22 Apr 2026"
+  }
+]

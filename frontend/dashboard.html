@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KachraConnect | Citizen Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="subpage-body">
+    <main class="subpage-shell dashboard-page">
+      <section class="dashboard-header reveal">
+        <div class="page-actions">
+          <a class="back-link" href="index.html">← Back to Home</a>
+          <button class="button button-ghost" type="button" data-logout-button hidden>
+            Logout
+          </button>
+        </div>
+        <span class="eyebrow">Personalized Dashboard</span>
+        <h1>Your neighbourhood impact, organized</h1>
+        <p>
+          Track report statuses, view badges, monitor leaderboard rank, and stay
+          updated on events and notification alerts.
+        </p>
+      </section>
+
+      <section class="dashboard-grid-large">
+        <article class="panel reveal">
+          <h2>My Reports</h2>
+          <ul class="info-list" data-dashboard-reports>
+            <li>Loading your latest reports...</li>
+          </ul>
+        </article>
+
+        <article class="panel reveal">
+          <h2>My Points</h2>
+          <p class="points-value" data-dashboard-points>0</p>
+          <p data-dashboard-user>Sign in to see your badges and city rank.</p>
+        </article>
+
+        <article class="panel reveal">
+          <h2>Notifications</h2>
+          <ul class="info-list" data-dashboard-notifications>
+            <li>Loading notification feed...</li>
+          </ul>
+        </article>
+
+        <article class="panel reveal">
+          <h2>Gamification</h2>
+          <div class="badge-stack" data-dashboard-badges>
+            <span>Loading badges...</span>
+          </div>
+          <ol class="info-list" data-dashboard-leaderboard>
+            <li>Loading leaderboard...</li>
+          </ol>
+        </article>
+
+        <article class="panel reveal" id="education">
+          <h2>Education Hub</h2>
+          <div class="edu-mini-grid">
+            <div class="edu-tile wet">Wet waste: compostables and kitchen scraps</div>
+            <div class="edu-tile dry">Dry waste: paper, plastics, metal, glass</div>
+            <div class="edu-tile hazardous">Hazardous: batteries, chemicals, e-waste</div>
+          </div>
+        </article>
+
+        <article class="panel reveal">
+          <h2>Action Calendar</h2>
+          <ul class="info-list" data-dashboard-events>
+            <li>Loading upcoming events...</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

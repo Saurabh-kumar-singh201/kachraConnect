@@ -1,0 +1,26 @@
+[
+  {
+    "id": "report-1775208819660-kb3hl0",
+    "ticketNumber": "KC-815004",
+    "userId": "user-1775198308112-2c90u8",
+    "issueType": "Illegal dumping",
+    "description": "hhjjh",
+    "address": "GPS tag pending",
+    "photoUrl": "/uploads/1775208819600-Screenshot-(2).png",
+    "status": "Pending",
+    "estimatedResponseTime": "24-48 hours",
+    "createdAt": "2026-04-03T09:33:39.660Z"
+  },
+  {
+    "id": "report-1775198453233-6cyryb",
+    "ticketNumber": "KC-400893",
+    "userId": "user-1775198308112-2c90u8",
+    "issueType": "Garbage pile",
+    "description": "its dirty",
+    "address": "GPS detected: Sector 62, Noida near metro station",
+    "photoUrl": "/uploads/1775198453157-Screenshot-(178).png",
+    "status": "Pending",
+    "estimatedResponseTime": "24-48 hours",
+    "createdAt": "2026-04-03T06:40:53.233Z"
+  }
+]

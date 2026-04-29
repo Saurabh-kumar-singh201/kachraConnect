@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KachraConnect | Report an Issue</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="subpage-body">
+    <main class="subpage-shell report-shell">
+      <section class="report-intro reveal">
+        <div class="page-actions">
+          <a class="back-link" href="index.html">← Back to Home</a>
+          <button class="button button-ghost" type="button" data-logout-button hidden>
+            Logout
+          </button>
+        </div>
+        <span class="eyebrow">Citizen Reporting Tool</span>
+        <h1>Send a waste issue to the right authority</h1>
+        <p>
+          Share a photo, select the issue type, add details, and attach GPS or a
+          manual address so the local team can act quickly.
+        </p>
+        <div class="reward-strip">
+          <span>Report filed +10</span>
+          <span>Resolved +20</span>
+          <span>Clean-up attended +50</span>
+          <span>Streak bonus available</span>
+        </div>
+      </section>
+
+      <section class="report-form-card reveal">
+        <form class="report-form" data-report-form enctype="multipart/form-data">
+          <label class="dropzone">
+            <span>Photo Upload</span>
+            <input type="file" name="photo" accept="image/*" />
+            <small>Drag & drop supported in production-ready implementation</small>
+          </label>
+          <label>
+            Issue Type
+            <select name="issueType" required>
+              <option value="">Select issue type</option>
+              <option>Garbage pile</option>
+              <option>Overflowing bin</option>
+              <option>Illegal dumping</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>
+            Description
+            <textarea
+              name="description"
+              rows="4"
+              placeholder="Describe the issue, landmark, and urgency"
+              required
+            ></textarea>
+          </label>
+          <div class="location-grid">
+            <button class="button button-ghost" type="button" data-gps-button>
+              Auto-detect GPS
+            </button>
+            <label>
+              Manual Address Fallback
+              <input
+                type="text"
+                name="address"
+                placeholder="Sector 62 market road, near metro pillar 18"
+              />
+            </label>
+          </div>
+          <input type="hidden" name="latitude" data-latitude-input />
+          <input type="hidden" name="longitude" data-longitude-input />
+          <div class="report-map-shell">
+            <div class="report-map-header">
+              <strong>Issue Location Map</strong>
+              <span>Use GPS or tap the map to place the report pin.</span>
+            </div>
+            <div class="real-map report-map" id="report-map" data-report-map></div>
+          </div>
+          <button class="button" type="submit">Submit Report</button>
+          <p class="form-note" data-report-message aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>

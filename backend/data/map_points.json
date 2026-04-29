@@ -1,0 +1,26 @@
+[
+  {
+    "id": "point-1",
+    "type": "dustbin",
+    "title": "Sector 62 Bin Hub",
+    "description": "Dry/Wet segregation | 6am - 10pm",
+    "lat": 28.6289,
+    "lng": 77.3649
+  },
+  {
+    "id": "point-2",
+    "type": "recycling",
+    "title": "Alpha 1 Recycling Centre",
+    "description": "Paper, plastic, glass | 9am - 7pm",
+    "lat": 28.4746,
+    "lng": 77.503
+  },
+  {
+    "id": "point-3",
+    "type": "collection",
+    "title": "Community Collection Point",
+    "description": "Organic drop-off | Daily pickup",
+    "lat": 28.5672,
+    "lng": 77.3218
+  }
+]

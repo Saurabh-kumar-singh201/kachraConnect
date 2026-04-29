@@ -1,0 +1,26 @@
+[
+  {
+    "id": "notif-1777004730327-zmax8o",
+    "userId": "user-1777004730323-4clvwp",
+    "message": "Welcome to KachraConnect. Your dashboard is ready.",
+    "createdAt": "2026-04-24T04:25:30.327Z"
+  },
+  {
+    "id": "notif-1775208819662-ssd4sv",
+    "userId": "user-1775198308112-2c90u8",
+    "message": "Report received for Illegal dumping. Ticket KC-815004 is now pending review.",
+    "createdAt": "2026-04-03T09:33:39.662Z"
+  },
+  {
+    "id": "notif-1775198453233-y0mtzm",
+    "userId": "user-1775198308112-2c90u8",
+    "message": "Report received for Garbage pile. Ticket KC-400893 is now pending review.",
+    "createdAt": "2026-04-03T06:40:53.233Z"
+  },
+  {
+    "id": "notif-1775198308119-f6lq4r",
+    "userId": "user-1775198308112-2c90u8",
+    "message": "Welcome to KachraConnect. Your dashboard is ready.",
+    "createdAt": "2026-04-03T06:38:28.119Z"
+  }
+]

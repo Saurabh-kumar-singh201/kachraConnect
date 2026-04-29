@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KachraConnect | Login & Register</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="subpage-body" data-auth-page="true">
+    <main class="subpage-shell auth-shell">
+      <section class="auth-copy reveal">
+        <a class="back-link" href="index.html">← Back to Home</a>
+        <span class="eyebrow">Authentication Flow</span>
+        <h1>Join India's cleaner-city network</h1>
+        <p>
+          Create an account to report waste issues, track updates, unlock
+          badges, and view your neighbourhood leaderboard.
+        </p>
+        <div class="auth-bullets">
+          <span>Simple email sign in and registration</span>
+          <span>City-based personalization</span>
+          <span>Dashboard redirect after sign in</span>
+        </div>
+      </section>
+
+      <section class="auth-panel reveal">
+        <div class="tab-row">
+          <button class="tab-button active" data-tab-target="register">Register</button>
+          <button class="tab-button" data-tab-target="login">Login</button>
+        </div>
+
+        <form
+          class="auth-form active"
+          data-tab-panel="register"
+          data-auth-mode="register"
+          data-redirect="dashboard.html"
+        >
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Full name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            City
+            <input type="text" name="city" placeholder="Noida" required />
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" placeholder="Create a password" required />
+          </label>
+          <button class="button" type="submit">Create Account</button>
+          <p class="form-note" aria-live="polite"></p>
+        </form>
+
+        <form
+          class="auth-form"
+          data-tab-panel="login"
+          data-auth-mode="login"
+          data-redirect="dashboard.html"
+        >
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" placeholder="Enter your password" required />
+          </label>
+          <button class="button" type="submit">Login</button>
+          <p class="form-note" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

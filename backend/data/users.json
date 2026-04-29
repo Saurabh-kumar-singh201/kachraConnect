@@ -1,0 +1,27 @@
+[
+  {
+    "id": "user-1775198308112-2c90u8",
+    "name": "Saurabh",
+    "email": "iamthegreatsk201@gmail.com",
+    "city": "noida",
+    "passwordHash": "$2a$10$HGUieUF35Pr.f4QdgEVnyudoRssMwbK5kwgyDV9UqMfY1RMs4REBO",
+    "points": 20,
+    "badges": [
+      "First Login",
+      "First Report"
+    ],
+    "createdAt": "2026-04-03T06:38:28.113Z"
+  },
+  {
+    "id": "user-1777004730323-4clvwp",
+    "name": "Saurabh kumar Singh",
+    "email": "me@example.com",
+    "city": "noida",
+    "passwordHash": "$2a$10$WVr.x./g4N7bD9fH20oy1./y59ze7ZJqdBC8zJjdMBoOwN6fiY3Gq",
+    "points": 0,
+    "badges": [
+      "First Login"
+    ],
+    "createdAt": "2026-04-24T04:25:30.323Z"
+  }
+]
